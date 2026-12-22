@@ -1,0 +1,30 @@
+test/registered/unit/npu/test_npu_memory_pool_npu.py
+  s_453bbd69c1b9b4::t_213042cca706f5 141-147,151-152
+  s_453bbd69c1b9b4::t_f6031f35916e6c 149-150
+  s_453bbd69c1b9b4::t_b9642a226ebf83 148
+  s_453bbd69c1b9b4::t_09189cc534afc1 153-154
+python/sglang/srt/hardware_backend/npu/memory_pool_npu.py
+  s_453bbd69c1b9b4::t_f6031f35916e6c 56,59-61,68
+  s_453bbd69c1b9b4::t_213042cca706f5 5-6,49-55,57-58,62-67,69-73
+  s_453bbd69c1b9b4::t_361b373b5afc0f 74-75
+python/sglang/srt/mem_cache/memory_pool.py
+  s_453bbd69c1b9b4::t_213042cca706f5 1492-1495
+  s_453bbd69c1b9b4::t_b9642a226ebf83 1482-1488
+  s_453bbd69c1b9b4::t_d2acc6a5ec050d 1489-1491
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2a55eeff4140419070343c362d5f2f41d3bdfbf2",
+  "prompts": {},
+  "sessions": {
+    "s_453bbd69c1b9b4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27da5-5ac9-77d3-b08d-6a716f79b9c8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liuyujia17 <liuyujia17@jd.com>"
+    }
+  }
+}
