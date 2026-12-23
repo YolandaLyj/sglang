@@ -1,0 +1,38 @@
+test/registered/unit/npu/attention/test_npu_ascend_gdn_backend.py
+  s_453bbd69c1b9b4::t_29b6597c0f3e22 467-468,478,487,490,612-628,641-643,645-672,674,680-681,690-694,696-738,740-741,744-750,755-756
+  s_453bbd69c1b9b4::t_326544b8c560e4 644
+  s_453bbd69c1b9b4::t_c90049e102ffc0 463,469,492,629-640,673,676-679,682-687,689,695,739,742-743,751-754
+  s_453bbd69c1b9b4::t_5e1a61344e6ca8 458-462,464-466,470-477,479-486,488-489,491,493-494,675,688
+python/sglang/srt/hardware_backend/npu/attention/cube_gdn.py
+  s_453bbd69c1b9b4::t_7cba36bcc6de2e 11-17,29-31,35-49,53-57,61-92,95-163,167-172,179-213,216-236,243-277,298,319-343,346-356,358-362,369-372,396-402
+  s_453bbd69c1b9b4::t_c90049e102ffc0 1-10,93-94,214-215,344-345
+  s_453bbd69c1b9b4::t_9746a982bce58a 18-28,32-34,50-52,58-60,164-166,173-178,237-242,278-297,299-318,357,363-368,373-395,403-423
+python/sglang/srt/hardware_backend/npu/attention/ascend_hybrid_linear_attn_backend.py
+  s_453bbd69c1b9b4::t_326544b8c560e4 320-324
+  s_453bbd69c1b9b4::t_9746a982bce58a 11,301,308-319,325,329,331,334-342,344
+python/sglang/srt/hardware_backend/npu/attention/ascend_gdn_backend.py
+  s_453bbd69c1b9b4::t_c90049e102ffc0 146,148,151-207
+  s_453bbd69c1b9b4::t_9746a982bce58a 1,19-22,33-34,37-38,41,109-112,128,144-145,150,371-392
+  s_453bbd69c1b9b4::t_326544b8c560e4 15,30,113-115,129-143,147,149
+docs/docs/hardware-platforms/ascend-npus/reference/environment_variables.mdx
+  s_453bbd69c1b9b4::t_c90049e102ffc0 31-34
+  s_453bbd69c1b9b4::t_3642f6b81e3f4b 30
+python/sglang/srt/environ.py
+  s_453bbd69c1b9b4::t_c90049e102ffc0 1507
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d52567975ed09dacd953cbc18accef9d0cffddae",
+  "prompts": {},
+  "sessions": {
+    "s_453bbd69c1b9b4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27da5-5ac9-77d3-b08d-6a716f79b9c8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liuyujia17 <liuyujia17@jd.com>"
+    }
+  }
+}
