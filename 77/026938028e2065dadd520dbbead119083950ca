@@ -1,0 +1,22 @@
+test/registered/unit/managers/test_scheduler_flush_cache_after_retract.py
+  s_47a1f01272d2b5::t_e8d29a2a526758 2,17,29,118-151
+  s_47a1f01272d2b5::t_42865fad2236d7 152-153
+python/sglang/srt/managers/scheduler.py
+  s_47a1f01272d2b5::t_5b9407f08cec16 7476-7477
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "77026938028e2065dadd520dbbead119083950ca",
+  "prompts": {},
+  "sessions": {
+    "s_47a1f01272d2b5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29364-1b63-76d0-ba31-0253a98f3575",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liuyujia17 <liuyujia17@jd.com>"
+    }
+  }
+}
